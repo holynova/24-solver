@@ -5,7 +5,7 @@
 </p>
 
 <p align="center">
-  <a href="https://xiaosang.cc/24-solver/">▶ 在线体验</a>
+  <a href="https://tools.xiaosang.cc/24-solver/">▶ 在线体验</a>
   ·
   <a href="https://github.com/holynova/24-solver">GitHub 仓库</a>
 </p>
